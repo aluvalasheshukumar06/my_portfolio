@@ -3,7 +3,7 @@ import ContactButton from './ContactButton';
 import AnimatedText from './AnimatedText';
 
 const ABOUT_TEXT =
-  "I'm a Computer Science graduate from NSUT, currently a Content R&D Trainee at PhysicsWallah, where I help ship live, customer-facing learning products. I focus on UI/UX, front-end development, and GenAI integration — turning rough ideas into clean, engaging digital experiences. Let's build something incredible together!";
+  "I am a Computer Science student passionate about software development, problem-solving, and learning new technologies. I have a strong interest in Java, SQL, Data Structures, and Web Development. I enjoy building projects, improving my coding skills, and exploring innovative solutions to real-world problems. My goal is to start my career as a software developer and contribute to impactful technology-driven projects.";
 
 const AboutSection = () => {
   return (
@@ -100,19 +100,15 @@ const AboutSection = () => {
                         {[
                           {
                             label: 'Languages',
-                            items: ['Python', 'JavaScript', 'HTML', 'CSS', 'SQL'],
+                            items: ['Java', 'SQL', 'HTML', 'CSS', 'JavaScript'],
                           },
                           {
                             label: 'Frameworks & Libraries',
-                            items: ['React', 'Tailwind', 'Pandas', 'NumPy', 'Scikit-learn', 'NLTK'],
+                            items: ['Spring Boot', 'React.js (Basic)', 'JDBC'],
                           },
                           {
                             label: 'Tools & Platforms',
-                            items: ['Figma', 'Vercel', 'Git', 'GitHub', 'Power BI', 'Canva', 'Excel'],
-                          },
-                          {
-                            label: 'AI & GenAI',
-                            items: ['Gemini', 'Claude', 'OpenAI', 'Prompt engineering'],
+                            items: ['Git', 'GitHub', 'VS Code', 'MySQL', 'MongoDB', 'Postman', 'Netlify', 'Vercel', 'Canva'],
                           },
                         ].map((group) => (
                           <div
